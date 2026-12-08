@@ -4,5 +4,23 @@
     <title>Murmure</title>
     <link>https://meenhal.github.io/murmure/</link>
     <language>fr</language>
+    <item>
+      <title>Murmure 1.0.0</title>
+      <pubDate>Tue, 08 Dec 2026 23:49:17 GMT</pubDate>
+      <sparkle:version>1</sparkle:version>
+      <sparkle:shortVersionString>1.0.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<p>Première version de Murmure, la dictée vocale locale et gratuite pour Mac. Maintiens ⌘ droite, parle, relâche : le texte s'écrit là où tu tapes. Rien ne quitte ton Mac.</p>
+<ul>
+<li>Plus de 20 modèles de reconnaissance au choix, exécutés sur la puce de ton Mac</li>
+<li>Ponctuation et mise en forme à la voix : « virgule », « à la ligne », « supprime ça »…</li>
+<li>Rédaction et traduction avec Apple Intelligence</li>
+<li>Vocabulaire personnel pour les noms propres et les termes techniques</li>
+<li>Transcription de fichiers audio et vidéo</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Meenhal/murmure/releases/download/v1.0.0/Murmure-1.0.0.zip" length="6074859" type="application/octet-stream" sparkle:edSignature="wsv5EQLav00uF7cBhEzrgjKMrAU64/k86ttnme1oEkXLWi3xJCzgdm6zCoGA69Q6cdtbFdFCrMbL30tORgXZBQ=="/>
+    </item>
   </channel>
 </rss>
