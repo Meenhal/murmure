@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murmure — dictée vocale locale pour macOS</title>
+<meta name="description" content="Dictée vocale pour macOS, 100 % locale et gratuite.">
+<link rel="icon" href="icon.png">
+<style>
+  :root { color-scheme: light dark; --fg: #1d1d1f; --muted: #6e6e73; --bg: #f5f5f7; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #f5f5f7; --muted: #a1a1a6; --bg: #000; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: var(--bg); color: var(--fg);
+         font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; text-align: center; padding: 48px 24px; }
+  main { max-width: 560px; }
+  img { width: 128px; height: 128px; }
+  h1 { font-size: 40px; font-weight: 700; letter-spacing: -0.02em; margin: 16px 0 8px; }
+  p { color: var(--muted); margin: 0 0 32px; text-wrap: balance; }
+  a.button { display: inline-block; background: #0071e3; color: #fff; text-decoration: none; font-weight: 600;
+             padding: 12px 28px; border-radius: 980px; transition: background .15s; }
+  a.button:hover { background: #0077ed; }
+  small { display: block; color: var(--muted); font-size: 13px; margin-top: 16px; }
+  small a { color: inherit; }
+</style>
+</head>
+<body>
+<main>
+  <img src="icon.png" alt="">
+  <h1>Murmure</h1>
+  <p>Dictée vocale pour macOS, 100 % locale et gratuite. Tu maintiens une touche, tu parles, tu relâches : le texte est collé là où tu écris.</p>
+  <a class="button" href="https://github.com/Meenhal/murmure/releases/latest/download/Murmure.dmg">Télécharger pour Mac</a>
+  <small>macOS 26 ou plus récent · Mac avec puce Apple · <a href="https://github.com/Meenhal/murmure/releases">Versions</a></small>
+</main>
+</body>
+</html>
